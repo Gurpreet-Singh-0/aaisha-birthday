@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/gift-email",
+      "schedule": "30 14 15-19 6 *"
+    },
+    {
+      "path": "/api/cron/birthday-email",
+      "schedule": "30 18 18 6 *"
+    }
+  ]
+}
